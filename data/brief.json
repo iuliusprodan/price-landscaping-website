@@ -1,0 +1,493 @@
+{
+  "business_name": "Price Landscaping",
+  "owner_name": null,
+  "contact_name": "Russell",
+  "contact_name_source": "google_reviews",
+  "contact_name_confidence": "high",
+  "contact_name_evidence_count": 3,
+  "contact_name_usage_allowed": true,
+  "possible_contact_name": null,
+  "phone": "07771 678044",
+  "email": null,
+  "phone_type": "mobile",
+  "whatsapp_candidate": true,
+  "email_available": false,
+  "whatsapp_available": "not_checked",
+  "contactability_status": "NEEDS_MANUAL_REVIEW",
+  "contactability_reason": "no email found; UK mobile present, requires manual WhatsApp contact",
+  "preferred_channel": "whatsapp",
+  "address": "14 Glebe Rd, Loughor, Swansea SA4 6QS, UK",
+  "opening_hours": [
+    "Monday: 7:00 AM – 5:00 PM",
+    "Tuesday: 7:00 AM – 5:00 PM",
+    "Wednesday: 7:00 AM – 5:00 PM",
+    "Thursday: 7:00 AM – 5:00 PM",
+    "Friday: 7:00 AM – 5:00 PM",
+    "Saturday: 9:00 AM – 1:00 PM",
+    "Sunday: Closed"
+  ],
+  "services": [
+    "Building & construction",
+    "Drain unblocking",
+    "landscapers"
+  ],
+  "services_meta": [
+    {
+      "name": "Building & construction",
+      "source": "google",
+      "direct": true
+    },
+    {
+      "name": "Drain unblocking",
+      "source": "review",
+      "direct": false
+    },
+    {
+      "name": "landscapers",
+      "source": "niche",
+      "direct": false
+    }
+  ],
+  "service_confidence": "inferred",
+  "service_sources": [
+    "google",
+    "review",
+    "niche"
+  ],
+  "service_area": [
+    "Swansea",
+    "Loughor, Swansea SA4 6QS",
+    "Loughor",
+    "Swansea SA4 6QS"
+  ],
+  "based_location": "Swansea, SA4",
+  "google_rating": 4.9,
+  "google_review_count": 123,
+  "google_review_count_sourced": true,
+  "service_areas_inferred": true,
+  "google_maps_url": "https://maps.google.com/?cid=7497137418951175093",
+  "website_status": "BROKEN_OR_BAD_SITE",
+  "website_check_notes": "GBP site pricelandscaping.co.uk dead (202,202)",
+  "website_url": "http://pricelandscaping.co.uk/",
+  "photos": [
+    {
+      "local": "images/01-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3lvwS9vpJ0vap0OmKQIodq30p-zhoe3GVqZXnzvRLFv4SatD_YGbcK9JlDUeUt9BJ6lyHnXuq4JZNd69FPnyEI8KKBM-4xG03eApWlOGgQTq-uuArA2m1__AEpu30qMneFU5NA1bCDbQwcv_gBHGJMg2r2dF2BQ8k7b-yefaBi8LLG6APdAUMOlA3uW6-qaPM0Kqau75ZKeiswUPUo9-D5zZjQHAjlzk5QoZ5-s3KGv-h5-UovgwiR11dieSbhCNcjaDQVHs0QcoEkQ6p1qPSRL4BhzMqLRivbL0vdrnwCYNpgHbDpsLzyqubrszux-QiQs207otF66UbHurKh9dypKLGnNyuXGpbHC1uxS37_4S0KYQ45G5VuJDVZPfyUekdN3_irwMqQVK9Ef7qub4uTojaRrxsSAq-kt1eHgMUy9hf9ksydlZoewJLdDjQ&key=REDACTED",
+      "width": 900,
+      "height": 1600,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/02-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3nMTytvaR1k7G6kSbQqt-cM9vJQDo0GoLNXVfzH9AoOK90rnKIZjzd3JtMvffDT9nj0qjDTXbG8WXbxsMTj7PTvo_-1aaSjMrMaRchj0x5EWVhAZ9krIYqkLceMFpRMubXgzozO2Nb9PiZdlWL9CtqOS55wqjhmulSw0B295ofaO87Nf_zCI1fYXLC_lpB9JULXyJzga_5zIavQTnwpqCWacWbENlG97G_9nKBOMTV-Bi-xVEnG2Obk2AmJrgOhgGHs3t5pevpvLGU9e_2WHjJSzP7e0NZLN_kp4Vmx8kvUGKyB-SWHoti7luibVPYd9jnjJSfoae1PZ7aqKKLO9mfQoOMkAyAoUGXsiRVa-TYwsLQa9BvCj0Lw4Lphb0SmVG5_0b1-3w6n8u9_ltYZW9mPUEuQez9_AY3zIDHdDO4q16M8JBcXES_GhDJ_q3fr&key=REDACTED",
+      "width": 1600,
+      "height": 901,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/03-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3laNcmLStI5vxJ0kwkU1aXTt32-OkdTcosyFHbVqR3H0a2dL0Yy6hjgC7tofb5eoWlpIA-7pYRZqRLktFA9aN_WVoO3KNRNSrVaQUCwEVFvd1f3NYMRsXDov8jWrALy5739nKcQJ74fdnEUe4KjlGJ_jt3CsDYIJEXODVq9OG6MUA-XDsCHSK0zQqPzi_hZibA8i4sqU7CI945qPpqdvCjgy7YyAuLNk4Db_PFmFkJMKqm0zeBfq-c2N8y7rjR-3vj_c7NMdfy9uPOUPPQbei8toFSyROEQkRwpH9oS6zWVq2kla38V9yir7zVqwGCnK27q9tXwa2gu4XMJGRH8mLwjN2npQGRkbjYVyZxVMsxG2G7IoGEujplmKTC6odUoMH_shxnhMmPxzzMBcnmis-KMr6jwgx_TrbO3PTEflpoI7M6wDoDuAhKPoskX1RUt&key=REDACTED",
+      "width": 1600,
+      "height": 901,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/04-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3mmtzDpzg8ZFubEUmMTTpoQRhdEQ2hTqTnHwQxNGj03-418WZg-bH3reNydSv-EmjJf5lyGA3ge6sePx2ZX1Skyd-n5IbNO7TkOOqAgyPOGsTyNTtjd7LK-B3_CnLUzNxAg0Q3C6zjLn6Gv0H_EF7nM4Y1mRbqlDy_YgnhqdiMjeTvDDybJ60t80Cce-yqeWXEnsiWAiNskMTReMpNCJBrKB8KEymApi93bHRZVozRU6ymDBNvpaLqVPsvCtyHIQo-CDiM_Ko2n8pjgGyMI2XHQRwz3PulB0cvQsS3gsSNZbNND38YK7payNXynwJEo95OiiOv91FjPTHLvZn5qeO_HWLWL6O8wbZ29Xgy_K1k8QgYyrA5CCGhCgycoPMdCCSwsAvmILMDIXF-EsoFgASWrOgFR_Nx9YLeDYRKmUobShtmq4gePnBas5Gwqng&key=REDACTED",
+      "width": 1600,
+      "height": 901,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/05-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3kNRzVekkObJ3AmpdIY1GufHVrqvZWtc4rzdlcahV9CPNVmA2VsYD0M6bVeSpgEz83UGPV-SJfa8Quyglk__maQcnUme_jpm8E_83TKw3E1Cz_2PeAWAvYs60m2DHyknKqTvY6zbCqMa6_j8RUdwyvPdY54rm7w8PgjqIsI_JVJkE2k-0t0rQx41pXbefJ1Cwi-O_92CO9C5iNuwQs5cJ-2Alrzn15c1Tc-qN4272RpyNom7tmzLxboLLUJMZfWJ_ptASonJ_vBr6s9pzeJH1Q7qdrB5cjm1sKJGKAPaImOmbHtpTTr6VJRyxh4s6g35KfcuP7XpvXlEPYHmh52eLVkymAs817_yQ5gnYMJNT_N7CJEX5R-Aox3tWTv2IS6GIdo6rNUFjbxv54QKvNw7iy0VY_rK5UObvq3-5q5v1tNwZXrfcmrqqcZ4lvmkeks&key=REDACTED",
+      "width": 1600,
+      "height": 901,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/06-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3nBKeiaZMTce7Q1RmzEIx0KoDM3S9hbmt9HVjUQT4V3MEEoB6CCoFhqM3gZSuE-5ZSOYYu3gdkJm6FWw1PfAcKvG-bPPKHeOZG8nSZhdEDLtS1bzZUHJ_6Doq8qdfz0HFEAIPtYlF4v5Mg_O2yvVFjA8d2m__MJtrSy4gxSng-zT2p5-1rggHhWwAFdCOt9gpZiYGuxC444YND3_9He76JVkHLVoZ_gAcEVKyAyRBen3Gwou0N1REn4B6r2FUZtTFQMOIG2PFA3t9QtRw2d5WtdQOYEqTUZuD4n4GcxjmoAfuAn50dh6Qf__gi6Kom97GcdryWtgYZD5uLi7ivL_Oq5xnZNSn-ptDDjW2OWzw2pcEbZAuvWAvTuCJ-EO-6xeuVMoaiPrdi2Y1shj4M2uH3PdmhcH-Z6AV6QKQhgEItULKFJ3L52v0dsitD0rw&key=REDACTED",
+      "width": 1600,
+      "height": 1200,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/07-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3mA9lfGSs53vjhblr8N3321ubp6OhZiP47jXPMhWyi7ItxY69xGFCw5Y0ZAY99-d-T7yILFcSeVkqsnFvuxhj2esEqPB6x_GxQ3ESVmxvO1TFmNrNUHVcI0bRwkZ7pqEfN8ju5EitdkWbq4WefZaFQtCW-JloTOa_bgRns1f1MI7S7ewPUP1xu8-wSyilmOfHRq2cMjDlv2Hm7pth1jcWw--BlcEKmvx-NQYTMBpWKba9cLg6KCTX5J8M_RMvlqCDh12xE1fT4-g8UFqjmKrh9F15qna7I_b__iM1JV8EYS35UcDaUQ0NG3wtSPRz2uEHLsqXHHTHYVfX8aA0fFc2xDJWVbnee4XWECS8klEqZsaOf2UNHbiytKqP18ZjDbpu3aZ-uU20m9qq1b-1_mRSRF8--bdYjks-sm4dnpQHywF04gmzYlD2C4VkMGEA&key=REDACTED",
+      "width": 1600,
+      "height": 901,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/08-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3l0DtVsYp1IflVcpm7z3_aktTjZaIok1z_0aztxddODwOwSEtSbb-AtYC3fm_rhOnM2OgMz8Bu1FLG1IYaxDQ5jCNAZNka7y0sfKfiwBxCdPq_bn1DUqakZlAUTLL4HxOf2mptPsf3PZyuCaCMOho5Obd4W55_vZVhoG-hSmdnFVQrFYzN9_lMHzPUf8hkqHeXCv7-FB4jeSyW7JULAAszMYcAQ3n6mYx4p0aIB4cK2ji-d_xGoEZojqyw_QasdCvdbidpJpgApPp4GsCw1R32HSrgJM6763gbg_wG9u5wGl5PVt_uctXRd6GzXpnLSVQVxOVwDAh5RVeSPUcElSy9CwPARXS4efRu7yy3no7vsW8l1THdF09B--JX1yaA3TRyzk9mBfZ5vXdhrJ3DkzTzrXaOjKo-kPuWJXgnbPq9APYHlBmCzpR9FcIn8ANfx&key=REDACTED",
+      "width": 1600,
+      "height": 901,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/09-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3ntcVAzy-aygK-gTI7upuwgitO5lll7tc8nZ0SDD-0kE2-HZOS-lWsYPz7wxdT2hgvAWp0pIq-rXmWLw7MM29DkU4fJ9CxbT8yDtRf1zyWpvrEUhTmkkyo01APkdlAfAsX5a0XJ2GXd8FvQRToM3pZlgL9-wZVZrNeXnyuDNcVqSflfxcvvus85tCkzeHwDggY6vJuPOAAK8lhUiyExpp4yMNCs8Ci4PZibCRAvEQG_oIFE_rurZGwvsmqBsBJiBi-_OIWMlEJpM7VZ5xaBeWwwEkGesJm2pnkvi9eyzZMV99PyZ7knM5Hk7_nC61NkHY-NTZkTrT0AVMJJ6BgfvSSdxOUfqNp6g_zOaTcpyByY7uDmem5facr5h3c7_ukoKynNvJWd6_N1OxhFSWMhe5srlFC1gaOXV6QuWkTFDfwQYEMBYg4j1MRPRKDTL-5D&key=REDACTED",
+      "width": 1600,
+      "height": 1200,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    },
+    {
+      "local": "images/10-places.webp",
+      "source_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3lAQEb96dirPGQ2dE13-BPerntUTsgv9bPvjH9xPFvsQIBI7QDlDMWLMIVYHFxojsUoxcOt18tdo71RlzPeeD6bWZeWhYyl9WZuRN7L5_Vlxj9arVdwvGriFmCeeRFHTngPL7AC8mowIcWOx_Z92vq_KzPrrfdE_c3KNjP-96BQYX8CipZij1lzX8bSnyoaudG8SxxUzQWMKT5LQ8_HyNDtnX1H1Jo2CYr2h03bnrw_GMT90cipyMGzefWaMIxzKVuV37SkkPvxxZSfaQhYiYyf20d0wg3XN5BAnLjD7_h2F1pXKQBiE531aBeU3dqf0eDixoNxINISYBJi8n9Tlbl0LLrgGxXb-7CSYwcmfaJ8xKM-08SD_Ma0IdQHjLj9z7B6EnMvvzeT-IMa8DAZyeFs6UuVTuczuHsOA2XsMNI_AvN5Omf_ZpwG3LL_fw&key=REDACTED",
+      "width": 1600,
+      "height": 1200,
+      "classification": "completed_project",
+      "pair_id": null,
+      "source_type": "google_places"
+    }
+  ],
+  "reviews": [
+    {
+      "text": "We are thrilled with the outcome of Russell’s work which has resulted in the transformation of our patio.  His eye for detail and perfection was noted throughout the project, not taking short-cuts and taking his time to ensure a high standard of work. He responded to requests to adapt the initial plan, as he progressed, resulting in an end product which is better than the one originally planned.  Russell faced challenges with the sickness of a team member, and virtually undertook the work single handed, which meant it took longer than anticipated, but this did not affect the standard of the work.\n\nRussell, and the team, were polite at all times, and easy to work with.  He managed the budget well and stuck to the original quote for the work, only charging for the additional job which we added to the project.\n\nWe would have no hesitation in recommending him and the team",
+      "reviewer": "Huw",
+      "rating": 5
+    },
+    {
+      "text": "Russel provided us with a first class service from beginning to end. He came round initially to chat through our plans for the garden and made some great suggestions of other things we could do. His team of workers were very friendly and professional and got the job done whatever the weather. I would have no problem in recommending to anyone looking to get their garden transformed. The difference between how our garden looked to now is like stepping outside into a totally different garden, the children can now go out and play safely and enjoy the new space.",
+      "reviewer": "Matthew",
+      "rating": 5
+    },
+    {
+      "text": "Russell and his team have been absolutely brilliant from start to finish. They brought our dream garden to life. We had a rough idea of what we wanted, but Russell provided incredible ideas that not only made our vision better, but also maximised the space around the side of our house.\n\nThe attention to detail is fantastic. All levels and falls are perfect, and the cuts around the drains are incredibly precise. We are so happy we waited for Russell to start this project. They are the first company I recommend to anyone looking for a landscaper.",
+      "reviewer": "Jamie",
+      "rating": 5
+    },
+    {
+      "text": "Great family firm, Russell, David and all the workforce were brilliant throughout, really happy with the finish.\n\nPolite, clean and tidy throughout the works. They had to fight the great Welsh weather over the past couple of months.\n\nNothing was too much trouble for Russell and the team.\n\nThanks for the new patio, keep up the good works. Would highly recommend. (Have done so already!)\n\nThanks\nAled & Hazel Samuel",
+      "reviewer": "Aled",
+      "rating": 5
+    },
+    {
+      "text": "I had my garden levelled off and porcelain slabs laid with sleeper steps made into a bank leading up to the top grass and sleeper beds. Great tranformation, all work done to a Very high standard. Russel kept me informed with what was going on daily.",
+      "reviewer": "Richard",
+      "rating": 5
+    }
+  ],
+  "social": {
+    "facebook": null,
+    "instagram": null,
+    "youtube": null,
+    "tiktok": null
+  },
+  "gallery_layout": "completed_project_gallery",
+  "photo_classification_summary": {
+    "completed_project": 10
+  },
+  "brand": {
+    "colours": [],
+    "logo_url": null,
+    "logo_local": null
+  },
+  "source_urls": [
+    "https://maps.google.com/?cid=7497137418951175093",
+    "http://pricelandscaping.co.uk/",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3lvwS9vpJ0vap0OmKQIodq30p-zhoe3GVqZXnzvRLFv4SatD_YGbcK9JlDUeUt9BJ6lyHnXuq4JZNd69FPnyEI8KKBM-4xG03eApWlOGgQTq-uuArA2m1__AEpu30qMneFU5NA1bCDbQwcv_gBHGJMg2r2dF2BQ8k7b-yefaBi8LLG6APdAUMOlA3uW6-qaPM0Kqau75ZKeiswUPUo9-D5zZjQHAjlzk5QoZ5-s3KGv-h5-UovgwiR11dieSbhCNcjaDQVHs0QcoEkQ6p1qPSRL4BhzMqLRivbL0vdrnwCYNpgHbDpsLzyqubrszux-QiQs207otF66UbHurKh9dypKLGnNyuXGpbHC1uxS37_4S0KYQ45G5VuJDVZPfyUekdN3_irwMqQVK9Ef7qub4uTojaRrxsSAq-kt1eHgMUy9hf9ksydlZoewJLdDjQ&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3nMTytvaR1k7G6kSbQqt-cM9vJQDo0GoLNXVfzH9AoOK90rnKIZjzd3JtMvffDT9nj0qjDTXbG8WXbxsMTj7PTvo_-1aaSjMrMaRchj0x5EWVhAZ9krIYqkLceMFpRMubXgzozO2Nb9PiZdlWL9CtqOS55wqjhmulSw0B295ofaO87Nf_zCI1fYXLC_lpB9JULXyJzga_5zIavQTnwpqCWacWbENlG97G_9nKBOMTV-Bi-xVEnG2Obk2AmJrgOhgGHs3t5pevpvLGU9e_2WHjJSzP7e0NZLN_kp4Vmx8kvUGKyB-SWHoti7luibVPYd9jnjJSfoae1PZ7aqKKLO9mfQoOMkAyAoUGXsiRVa-TYwsLQa9BvCj0Lw4Lphb0SmVG5_0b1-3w6n8u9_ltYZW9mPUEuQez9_AY3zIDHdDO4q16M8JBcXES_GhDJ_q3fr&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3laNcmLStI5vxJ0kwkU1aXTt32-OkdTcosyFHbVqR3H0a2dL0Yy6hjgC7tofb5eoWlpIA-7pYRZqRLktFA9aN_WVoO3KNRNSrVaQUCwEVFvd1f3NYMRsXDov8jWrALy5739nKcQJ74fdnEUe4KjlGJ_jt3CsDYIJEXODVq9OG6MUA-XDsCHSK0zQqPzi_hZibA8i4sqU7CI945qPpqdvCjgy7YyAuLNk4Db_PFmFkJMKqm0zeBfq-c2N8y7rjR-3vj_c7NMdfy9uPOUPPQbei8toFSyROEQkRwpH9oS6zWVq2kla38V9yir7zVqwGCnK27q9tXwa2gu4XMJGRH8mLwjN2npQGRkbjYVyZxVMsxG2G7IoGEujplmKTC6odUoMH_shxnhMmPxzzMBcnmis-KMr6jwgx_TrbO3PTEflpoI7M6wDoDuAhKPoskX1RUt&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3mmtzDpzg8ZFubEUmMTTpoQRhdEQ2hTqTnHwQxNGj03-418WZg-bH3reNydSv-EmjJf5lyGA3ge6sePx2ZX1Skyd-n5IbNO7TkOOqAgyPOGsTyNTtjd7LK-B3_CnLUzNxAg0Q3C6zjLn6Gv0H_EF7nM4Y1mRbqlDy_YgnhqdiMjeTvDDybJ60t80Cce-yqeWXEnsiWAiNskMTReMpNCJBrKB8KEymApi93bHRZVozRU6ymDBNvpaLqVPsvCtyHIQo-CDiM_Ko2n8pjgGyMI2XHQRwz3PulB0cvQsS3gsSNZbNND38YK7payNXynwJEo95OiiOv91FjPTHLvZn5qeO_HWLWL6O8wbZ29Xgy_K1k8QgYyrA5CCGhCgycoPMdCCSwsAvmILMDIXF-EsoFgASWrOgFR_Nx9YLeDYRKmUobShtmq4gePnBas5Gwqng&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3kNRzVekkObJ3AmpdIY1GufHVrqvZWtc4rzdlcahV9CPNVmA2VsYD0M6bVeSpgEz83UGPV-SJfa8Quyglk__maQcnUme_jpm8E_83TKw3E1Cz_2PeAWAvYs60m2DHyknKqTvY6zbCqMa6_j8RUdwyvPdY54rm7w8PgjqIsI_JVJkE2k-0t0rQx41pXbefJ1Cwi-O_92CO9C5iNuwQs5cJ-2Alrzn15c1Tc-qN4272RpyNom7tmzLxboLLUJMZfWJ_ptASonJ_vBr6s9pzeJH1Q7qdrB5cjm1sKJGKAPaImOmbHtpTTr6VJRyxh4s6g35KfcuP7XpvXlEPYHmh52eLVkymAs817_yQ5gnYMJNT_N7CJEX5R-Aox3tWTv2IS6GIdo6rNUFjbxv54QKvNw7iy0VY_rK5UObvq3-5q5v1tNwZXrfcmrqqcZ4lvmkeks&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3nBKeiaZMTce7Q1RmzEIx0KoDM3S9hbmt9HVjUQT4V3MEEoB6CCoFhqM3gZSuE-5ZSOYYu3gdkJm6FWw1PfAcKvG-bPPKHeOZG8nSZhdEDLtS1bzZUHJ_6Doq8qdfz0HFEAIPtYlF4v5Mg_O2yvVFjA8d2m__MJtrSy4gxSng-zT2p5-1rggHhWwAFdCOt9gpZiYGuxC444YND3_9He76JVkHLVoZ_gAcEVKyAyRBen3Gwou0N1REn4B6r2FUZtTFQMOIG2PFA3t9QtRw2d5WtdQOYEqTUZuD4n4GcxjmoAfuAn50dh6Qf__gi6Kom97GcdryWtgYZD5uLi7ivL_Oq5xnZNSn-ptDDjW2OWzw2pcEbZAuvWAvTuCJ-EO-6xeuVMoaiPrdi2Y1shj4M2uH3PdmhcH-Z6AV6QKQhgEItULKFJ3L52v0dsitD0rw&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3mA9lfGSs53vjhblr8N3321ubp6OhZiP47jXPMhWyi7ItxY69xGFCw5Y0ZAY99-d-T7yILFcSeVkqsnFvuxhj2esEqPB6x_GxQ3ESVmxvO1TFmNrNUHVcI0bRwkZ7pqEfN8ju5EitdkWbq4WefZaFQtCW-JloTOa_bgRns1f1MI7S7ewPUP1xu8-wSyilmOfHRq2cMjDlv2Hm7pth1jcWw--BlcEKmvx-NQYTMBpWKba9cLg6KCTX5J8M_RMvlqCDh12xE1fT4-g8UFqjmKrh9F15qna7I_b__iM1JV8EYS35UcDaUQ0NG3wtSPRz2uEHLsqXHHTHYVfX8aA0fFc2xDJWVbnee4XWECS8klEqZsaOf2UNHbiytKqP18ZjDbpu3aZ-uU20m9qq1b-1_mRSRF8--bdYjks-sm4dnpQHywF04gmzYlD2C4VkMGEA&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3l0DtVsYp1IflVcpm7z3_aktTjZaIok1z_0aztxddODwOwSEtSbb-AtYC3fm_rhOnM2OgMz8Bu1FLG1IYaxDQ5jCNAZNka7y0sfKfiwBxCdPq_bn1DUqakZlAUTLL4HxOf2mptPsf3PZyuCaCMOho5Obd4W55_vZVhoG-hSmdnFVQrFYzN9_lMHzPUf8hkqHeXCv7-FB4jeSyW7JULAAszMYcAQ3n6mYx4p0aIB4cK2ji-d_xGoEZojqyw_QasdCvdbidpJpgApPp4GsCw1R32HSrgJM6763gbg_wG9u5wGl5PVt_uctXRd6GzXpnLSVQVxOVwDAh5RVeSPUcElSy9CwPARXS4efRu7yy3no7vsW8l1THdF09B--JX1yaA3TRyzk9mBfZ5vXdhrJ3DkzTzrXaOjKo-kPuWJXgnbPq9APYHlBmCzpR9FcIn8ANfx&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3ntcVAzy-aygK-gTI7upuwgitO5lll7tc8nZ0SDD-0kE2-HZOS-lWsYPz7wxdT2hgvAWp0pIq-rXmWLw7MM29DkU4fJ9CxbT8yDtRf1zyWpvrEUhTmkkyo01APkdlAfAsX5a0XJ2GXd8FvQRToM3pZlgL9-wZVZrNeXnyuDNcVqSflfxcvvus85tCkzeHwDggY6vJuPOAAK8lhUiyExpp4yMNCs8Ci4PZibCRAvEQG_oIFE_rurZGwvsmqBsBJiBi-_OIWMlEJpM7VZ5xaBeWwwEkGesJm2pnkvi9eyzZMV99PyZ7knM5Hk7_nC61NkHY-NTZkTrT0AVMJJ6BgfvSSdxOUfqNp6g_zOaTcpyByY7uDmem5facr5h3c7_ukoKynNvJWd6_N1OxhFSWMhe5srlFC1gaOXV6QuWkTFDfwQYEMBYg4j1MRPRKDTL-5D&key=REDACTED",
+    "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=AaVGc3lAQEb96dirPGQ2dE13-BPerntUTsgv9bPvjH9xPFvsQIBI7QDlDMWLMIVYHFxojsUoxcOt18tdo71RlzPeeD6bWZeWhYyl9WZuRN7L5_Vlxj9arVdwvGriFmCeeRFHTngPL7AC8mowIcWOx_Z92vq_KzPrrfdE_c3KNjP-96BQYX8CipZij1lzX8bSnyoaudG8SxxUzQWMKT5LQ8_HyNDtnX1H1Jo2CYr2h03bnrw_GMT90cipyMGzefWaMIxzKVuV37SkkPvxxZSfaQhYiYyf20d0wg3XN5BAnLjD7_h2F1pXKQBiE531aBeU3dqf0eDixoNxINISYBJi8n9Tlbl0LLrgGxXb-7CSYwcmfaJ8xKM-08SD_Ma0IdQHjLj9z7B6EnMvvzeT-IMa8DAZyeFs6UuVTuczuHsOA2XsMNI_AvN5Omf_ZpwG3LL_fw&key=REDACTED"
+  ],
+  "notes": [
+    "owner_name not found in public sources",
+    "email not found in public sources",
+    "contact_name \"Russell\" from 3 Google review mention(s) (high confidence); owner_name not set",
+    "contactability=NEEDS_MANUAL_REVIEW",
+    "no email found; UK mobile present, requires manual WhatsApp contact",
+    "Google address city (Swansea) differs from prospect region (Loughor, Swansea SA4 6QS)",
+    "Logo discovery: Website fetch failed for logo discovery: 202",
+    "Photo discovery: 10/10 selected (Enough photos for photo-led layout)"
+  ],
+  "missing_fields": [
+    "owner_name",
+    "email",
+    "facebook",
+    "instagram"
+  ],
+  "website_url_validation": {
+    "validated_at": "2026-06-17T19:26:02.771Z",
+    "issue": null,
+    "note": "website_url valid",
+    "previous_url": "http://pricelandscaping.co.uk/"
+  },
+  "prospect_region": "Loughor, Swansea SA4 6QS",
+  "location_validation_status": "LOCATION_MISMATCH_NEEDS_REVIEW",
+  "directory_probes": [
+    {
+      "platform": "checkatrade",
+      "candidate_url": "https://www.checkatrade.com/trades/price-landscaping",
+      "status": "FOUND_FROM_SNIPPET",
+      "confidence": "low",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 1,
+      "identity_match_signals": [
+        "exact_name"
+      ],
+      "homonym_url": null,
+      "search_query": "site:checkatrade.com \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "snippet_unverified_single_signal"
+    },
+    {
+      "platform": "trustatrader",
+      "candidate_url": "https://www.trustatrader.com/",
+      "status": "NOT_FOUND_HOMONYM",
+      "confidence": "rejected",
+      "title": "Find Trusted Traders and Local Tradesmen | TrustATrader",
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 0,
+      "identity_match_signals": [],
+      "homonym_url": "https://www.trustatrader.com/",
+      "search_query": "site:trustatrader.com \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "identity_homonym"
+    },
+    {
+      "platform": "yell",
+      "candidate_url": "https://www.yell.com/biz/price-landscaping-swansea-sa4-6qs/",
+      "status": "FOUND_FROM_SNIPPET",
+      "confidence": "low",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 1,
+      "identity_match_signals": [
+        "exact_name"
+      ],
+      "homonym_url": null,
+      "search_query": "site:yell.com \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "snippet_unverified_single_signal"
+    },
+    {
+      "platform": "mybuilder",
+      "candidate_url": "https://www.mybuilder.com/profile/price-landscaping",
+      "status": "FOUND_FROM_SNIPPET",
+      "confidence": "low",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 1,
+      "identity_match_signals": [
+        "exact_name"
+      ],
+      "homonym_url": null,
+      "search_query": "site:mybuilder.com \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "snippet_unverified_single_signal"
+    },
+    {
+      "platform": "rated_people",
+      "candidate_url": null,
+      "status": "NOT_FOUND",
+      "confidence": "rejected",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 0,
+      "identity_match_signals": [],
+      "homonym_url": null,
+      "search_query": "site:ratedpeople.com \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "candidates_exhausted"
+    },
+    {
+      "platform": "bark",
+      "candidate_url": null,
+      "status": "NOT_FOUND",
+      "confidence": "rejected",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 0,
+      "identity_match_signals": [],
+      "homonym_url": null,
+      "search_query": "site:bark.com \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "candidates_exhausted"
+    },
+    {
+      "platform": "houzz",
+      "candidate_url": null,
+      "status": "NOT_FOUND",
+      "confidence": "rejected",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 0,
+      "identity_match_signals": [],
+      "homonym_url": null,
+      "search_query": "site:houzz.co.uk \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "candidates_exhausted"
+    },
+    {
+      "platform": "trustpilot",
+      "candidate_url": "https://www.trustpilot.com/review/price-landscaping",
+      "status": "FOUND_FROM_SNIPPET",
+      "confidence": "low",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 1,
+      "identity_match_signals": [
+        "exact_name"
+      ],
+      "homonym_url": null,
+      "search_query": "site:uk.trustpilot.com \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "snippet_unverified_single_signal"
+    },
+    {
+      "platform": "myjobquote",
+      "candidate_url": null,
+      "status": "NOT_FOUND",
+      "confidence": "rejected",
+      "title": null,
+      "rating": null,
+      "review_count": null,
+      "member_since": null,
+      "badges": [],
+      "review_snippets": [],
+      "phone_visible": false,
+      "verification_reasons": [],
+      "identity_match_count": 0,
+      "identity_match_signals": [],
+      "homonym_url": null,
+      "search_query": "site:myjobquote.co.uk \"Price Landscaping\" Swansea SA4 6QS SA4",
+      "probed": true,
+      "note": "candidates_exhausted"
+    }
+  ],
+  "enrichment": {
+    "enriched_at": "2026-06-17T19:26:14.241Z",
+    "email_domain_checked": false,
+    "website_discovery_run": true
+  },
+  "lead_validity": {
+    "lead_validity_status": "NEEDS_MANUAL_REVIEW",
+    "lead_validity_reason": "reason=bot_or_access_blocked; status=202; final=http://pricelandscaping.co.uk/",
+    "pitch_type": "manual_review",
+    "website_status": "BROKEN_OR_BAD_SITE",
+    "website_url": "http://pricelandscaping.co.uk/",
+    "website_discovery_classification": "NEEDS_MANUAL_REVIEW",
+    "email_domain_website": null,
+    "source_confidence_summary": {
+      "overall": "medium",
+      "verified_platforms": [
+        "google_places",
+        "email_domain_website"
+      ],
+      "rejected_platforms": [],
+      "notes": []
+    },
+    "ready_for_build": false,
+    "ready_for_design": false,
+    "ready_for_pitch": false,
+    "manual_review_required": true,
+    "has_real_website": false,
+    "truly_no_website": false,
+    "warnings": [
+      "LOCATION_MISMATCH_NEEDS_REVIEW",
+      "contactability=NEEDS_MANUAL_REVIEW",
+      "no email found; UK mobile present, requires manual WhatsApp contact",
+      "Location mismatch: LOCATION_MISMATCH_NEEDS_REVIEW - pitch blocked until resolved",
+      "Website discovery needs manual review"
+    ],
+    "manual_asset_status": "OK",
+    "pause_before_open_design": false
+  },
+  "source_quality": {
+    "source_quality_status": "PASS_WITH_WARNINGS",
+    "source_quality_reason": "Lead validity requires manual review; Directory probes ran but no verified third-party profiles found",
+    "website_url_validated": true,
+    "email_domain_checked": true,
+    "enrichment_complete": true,
+    "logo_discovery_attempted": true,
+    "photo_discovery_attempted": true,
+    "directory_probes": {
+      "attempted": true,
+      "platforms_probed": 9,
+      "verified_profiles": 0,
+      "unverified_profiles": 4,
+      "blocked": []
+    },
+    "warnings": [
+      "Lead validity requires manual review",
+      "Directory probes ran but no verified third-party profiles found"
+    ],
+    "blockers": []
+  }
+}

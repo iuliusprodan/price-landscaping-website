@@ -1,0 +1,43 @@
+{
+  "slug": "price-landscaping",
+  "business_name": "Price Landscaping",
+  "trade": "Landscaper (garden transformations, patios and driveways)",
+  "location": "Loughor, Swansea (SA4)",
+  "authored_by": "claude-direct",
+  "positioning": "A Loughor-based landscaping team that takes on whole-garden transformations - patios, driveways, levelling, retaining walls and turf - and is known for getting the levels, falls and drain cuts exactly right. The proof is a 4.9 rating from 123 Google reviews, which is unusually high volume for a one-area trade and is the single strongest signal to lead on.",
+  "core_strength": "Precision on the parts that go wrong elsewhere: levels and falls run true, drain cuts are clean, and the original quote is held. Reviewers single out attention to detail and a finish that matches or beats the plan they were sold.",
+  "lead_evidence_points": [
+    "4.9 Google rating from 123 reviews (sourced, high volume for a local landscaper)",
+    "Reviewers name precise levels, falls and drain cuts ('All levels and falls are perfect, and the cuts around the drains are incredibly precise')",
+    "Held to the original quote, only charging for added work (Huw review)",
+    "A family firm - Russell and David named, plus a wider team (Aled review)",
+    "Photo evidence shows finished sandstone and porcelain patios, block paving, sleeper retaining walls, turf and fencing"
+  ],
+  "hero_strategy": {
+    "image": "04-places.webp",
+    "image_reason": "Wide, well-lit, fully finished grey porcelain patio with a raised planting bed, steps and a garden room behind - the high-end whole-garden transformation the reviews describe. Crops cleanly landscape and portrait.",
+    "headline_angle": "Trade-led: garden landscaping + Loughor/Swansea + the transformation/levels-true outcome. Not a review quote, not a name, not a platitude.",
+    "subhead_angle": "One sentence: what they do (patios, driveways, full gardens) across Swansea, with the precision/levels framing."
+  },
+  "services_plan": [
+    "Patios and paving (Indian sandstone, porcelain, riven slate) - drawn from photos 02/03/04/05/09 and the patio reviews",
+    "Block paving and driveways - photo 01 (block-paved path/drive with charcoal border)",
+    "Garden levelling and turfing - photo 08 (levelled lawn + path), Richard review (levelled off, slabs laid)",
+    "Sleeper retaining walls and raised beds - photos 06/07 (sleeper walls, raised beds, steps)",
+    "Fencing - photo 10 (close-board fence run), business name 'fencing' adjacency in niche",
+    "Dry-stone and feature walling - photo 09 (stone-faced raised beds and seating walls)"
+  ],
+  "services_note": "Trim to 5-6 real services. NEVER use the brief's Google Places categories ('Building & construction', 'Drain unblocking', 'landscapers') as service items. Each description anchored to photo or review evidence.",
+  "recent_work_gate": {
+    "decision": "KEEP",
+    "high_quality_count": 10,
+    "finished_count": 10,
+    "reason": "All 10 Google photos vision-verified as finished, high-quality landscaping projects (patios, paving, walls, turf, fencing). Gate (>=4 quality + >=2 finished) comfortably met."
+  },
+  "reviews_plan": "Exactly one review section. Use 3-4 of the 5 Google reviews. Russell/David are named in review bodies (3+ mentions) and contact_name_usage_allowed=true, so referencing Russell in framing prose is allowed; attribution stays 'Google review'. No reviewer first name as a section headline.",
+  "coverage_plan": "Base SA4 Loughor/Swansea. Real surrounding districts: Gorseinon, Penllergaer, Pontarddulais, Gowerton, Penclawdd, Llanelli, Bynea, Gowerton, Mumbles, Killay, Sketty, Morriston, Clydach. Keyless Google map centred on SA4.",
+  "contact_plan": "Two-column dark-ink contact: left = framing + phone (07771 678044) click-to-call + base SA4 + hours; right = presentational quote form.",
+  "stats_plan": ["4.9 Google rating", "123 Google reviews", "Mon-Sat callable (7am-5pm weekdays, Sat morning)"],
+  "p1_status": "BROKEN_OR_BAD_SITE confirmed - pricelandscaping.co.uk returns a SiteGround captcha shim (202, 167 bytes) with no real site behind it; independently probed apex+www. Proceed to build.",
+  "swap_test_guard": "Every copy block must anchor on Price Landscaping specifics: Loughor/SA4, 123 reviews, levels/falls/drain-cut precision, sleeper walls, the family-firm Russell/David detail. Avoid generic landscaper filler."
+}

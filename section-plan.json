@@ -1,0 +1,53 @@
+{
+  "slug": "price-landscaping",
+  "generic_plan": false,
+  "rhythm": "hero -> proof strip -> the difference (about, <=2 content rows + stats inline) -> services -> gallery -> reviews -> process -> areas + hours -> contact (two-col, dark ink)",
+  "sections": [
+    {
+      "id": "hero",
+      "purpose": "Trade-led headline: garden landscaping, patios and driveways across Loughor and Swansea, levels and falls run true. Full-bleed hero 04 (finished porcelain patio + raised bed + garden room). CTAs: Get a quote + call.",
+      "headline": "Garden landscaping, patios and driveways across Loughor and Swansea, with the levels run true.",
+      "image": "04-places.webp"
+    },
+    {
+      "id": "proof-strip",
+      "purpose": "Evidence marquee: 4.9 on Google, 123 reviews, Loughor SA4, levels and falls run true, original quote held, Monday to Saturday. Infinite loop, animates all viewports.",
+      "image": null
+    },
+    {
+      "id": "the-difference",
+      "purpose": "About / what Price Landscaping is known for. 3 short content rows from review evidence (levels, falls and drain cuts run true; ideas that maximise the space; quote held, site kept clean) + inline stats band (4.9, 123 reviews, days callable).",
+      "image": null
+    },
+    {
+      "id": "services",
+      "purpose": "6 real services derived from photos + reviews: patios and paving, block paving and driveways, garden levelling and turf, sleeper retaining walls and raised beds, fencing, feature and dry-stone walling. Single brand-accent dot marker per row (no codes, no numbers, no icons). NEVER use Google Places categories (Building & construction, Drain unblocking).",
+      "image": null
+    },
+    {
+      "id": "gallery",
+      "purpose": "Recent work. 9 finished photos (gate KEPT: 10/10 finished, vision-verified; 04 used as hero). Masonry, captions neutral + Swansea.",
+      "image": "01,02,03,05,06,07,08,09,10 (+04 hero)"
+    },
+    {
+      "id": "reviews",
+      "purpose": "Exactly one review section. 4 Google review quotes, attributed 'Google review'. Named people (Russell, David) checked against review bodies. No reviewer first name as a headline.",
+      "image": null
+    },
+    {
+      "id": "process",
+      "purpose": "How a job works - a real 4-step sequence (numbers allowed here only): visit + plan + price, set out levels and falls, build and lay, finish and leave clean.",
+      "image": null
+    },
+    {
+      "id": "areas",
+      "purpose": "Coverage: 8-14 real districts around SA4 (Gorseinon, Penllergaer, Pontarddulais, Gowerton, Penclawdd, Sketty, Killay, Mumbles, Morriston, Clydach, Llanelli, Bynea) + framing sentence + keyless Google Maps embed on SA4 + hours.",
+      "image": null
+    },
+    {
+      "id": "quote",
+      "purpose": "Two-column contact on dark ink. Left: framing + phone (07771 678044) / base SA4 / hours. Right: presentational quote form.",
+      "image": null
+    }
+  ]
+}

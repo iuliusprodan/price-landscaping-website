@@ -1,0 +1,26 @@
+{
+  "slug": "price-landscaping",
+  "confidence": "medium",
+  "distinctive_angle": "Garden landscaping, patios and driveways across Loughor and Swansea, finished with the levels and falls run true and the original quote held, by a family firm reviewers call meticulous.",
+  "tone_words": ["precise", "considered", "tidy", "plain-spoken", "reliable"],
+  "specific_proof_points": [
+    "Rated 4.9 on Google from 123 reviews",
+    "Levels and falls run true and the cuts around the drains are precise",
+    "Ideas that maximise the space, often better than the plan first sold",
+    "Held to the original quote, charging only for added work",
+    "A family firm, Russell and David with their team across Swansea",
+    "Patios, block paving and driveways, levelling and turf, sleeper retaining walls and fencing"
+  ],
+  "banned": [
+    "no em or en dashes",
+    "no generic salesy phrases",
+    "no meta-provenance (never explain the copy came from reviews/Google)",
+    "no first-person hero narrative or owner backstory",
+    "no unsupported badges"
+  ],
+  "owner_name": {
+    "name": "Russell",
+    "usage_allowed": true,
+    "note": "contact_name 'Russell' named in 3+ review bodies (high confidence, contact_name_usage_allowed=true); David also named in the Aled review. Use sparingly and factually; never as a hero headline or backstory."
+  }
+}
