@@ -1,3 +1,4 @@
+import { editLayerContent } from "../editlayer/content";
 import { SiteEnhancements } from "@/components/SiteEnhancements";
 import { QuoteForm } from "@/components/QuoteForm";
 
@@ -11,90 +12,47 @@ const GOOGLE_URL = "https://maps.google.com/?cid=7497137418951175093";
 // and the review evidence (levels and falls run true, drain cuts precise).
 // NEVER the Google Places categories (Building & construction, Drain unblocking).
 // Single cedar dot marker per row.
-const services = [
-  {
-    name: "Patios and paving",
-    desc: "Indian sandstone, porcelain and riven slate patios laid level, with the falls set to run water off and clean cuts around drains and edges.",
-  },
-  {
-    name: "Block paving and driveways",
-    desc: "Block-paved paths and driveways set out with a contrasting border course, edges restrained and the surface left even underfoot.",
-  },
-  {
-    name: "Garden levelling and turf",
-    desc: "Sloping or tired gardens levelled off and finished with fresh turf, so the lawn sits flat and the family can use the whole space.",
-  },
-  {
-    name: "Sleeper walls and raised beds",
-    desc: "Timber sleeper retaining walls, steps and raised planting beds built to hold a bank and split a garden into usable levels.",
-  },
-  {
-    name: "Fencing",
-    desc: "Close-board and panel fencing put up straight along boundaries and drives, posts set firm and the line kept true over uneven ground.",
-  },
-  {
-    name: "Feature and dry-stone walling",
-    desc: "Stone-faced seating walls and planters that frame a patio and tie the hard landscaping together, built square to the levels around them.",
-  },
-];
+const services = editLayerContent.collections["col_services_aea0d991"].items.map((item) => ({
+  id: item.id,
+  "name": item.fields["name"],
+  "desc": item.fields["desc"],
+}));
 
 // HERO is 04 (wide finished grey porcelain patio with raised bed, steps and a
 // garden room behind - the whole-garden transformation the reviews describe).
 // Gallery is the remaining 9 finished shots. All 10 photos vision-verified as
 // finished, high-quality projects, so the Recent-work gate is KEPT.
-const gallery = [
-  { src: "/assets/images/03-places.webp", cap: "Sandstone patio and new lawn, Swansea" },
-  { src: "/assets/images/09-places.webp", cap: "Levelled porcelain patio with stone walling, Swansea" },
-  { src: "/assets/images/01-places.webp", cap: "Block-paved path with charcoal border, Swansea" },
-  { src: "/assets/images/02-places.webp", cap: "Riven slate patio, Swansea" },
-  { src: "/assets/images/06-places.webp", cap: "Sleeper retaining wall and raised bed, Swansea" },
-  { src: "/assets/images/07-places.webp", cap: "Sleeper-edged path and steps, Swansea" },
-  { src: "/assets/images/05-places.webp", cap: "Slate patio laid to falls, Swansea" },
-  { src: "/assets/images/08-places.webp", cap: "Levelled lawn and paved path, Swansea" },
-  { src: "/assets/images/10-places.webp", cap: "Close-board fencing along a drive, Swansea" },
-];
+const gallery = editLayerContent.collections["col_gallery_81e5fb49"].items.map((item) => ({
+  id: item.id,
+  "src": item.fields["src"],
+  "cap": item.fields["cap"],
+}));
 
-const stats = [
-  { num: "4.9", label: "Google rating" },
-  { num: "123", label: "Google reviews" },
-  { num: "6 days", label: "Monday to Saturday" },
-];
+const stats = editLayerContent.collections["col_stats_f56071f0"].items.map((item) => ({
+  id: item.id,
+  "num": item.fields["num"],
+  "label": item.fields["label"],
+}));
 
-const districts = [
-  "Gorseinon", "Penllergaer", "Pontarddulais", "Gowerton", "Penclawdd", "Llanelli",
-  "Bynea", "Killay", "Sketty", "Mumbles", "Morriston", "Clydach",
-];
+const districts = editLayerContent.collections["col_districts_06960e68"].items.map((item) => item.fields["value"]);
 
 const marquee = [
-  "4.9 on Google", "123 local reviews", "Loughor, Swansea SA4", "Levels and falls run true",
-  "The original quote held", "Monday to Saturday",
+  editLayerContent.scalars["99d57bab2328d848"], editLayerContent.scalars["a462774267ff32f4"], editLayerContent.scalars["27e538d834fac86f"], editLayerContent.scalars["fe68c4fb2816754b"],
+  editLayerContent.scalars["b00511c7c48ec8f2"], editLayerContent.scalars["02593904bb8e88a0"],
 ];
 
-const reviews = [
-  {
-    text: `Russell and his team have been absolutely brilliant from start to finish. We had a rough idea of what we wanted, but Russell provided incredible ideas that not only made our vision better, but also maximised the space around the side of our house. The attention to detail is fantastic. All levels and falls are perfect, and the cuts around the drains are incredibly precise.`,
-    by: "Google review",
-  },
-  {
-    text: `We are thrilled with the outcome which has resulted in the transformation of our patio. His eye for detail and perfection was noted throughout the project, not taking short-cuts and taking his time to ensure a high standard of work. He managed the budget well and stuck to the original quote, only charging for the additional job which we added.`,
-    by: "Google review",
-  },
-  {
-    text: `Great family firm, Russell, David and all the workforce were brilliant throughout, really happy with the finish. Polite, clean and tidy throughout the works. They had to fight the great Welsh weather over the past couple of months. Nothing was too much trouble. Thanks for the new patio.`,
-    by: "Google review",
-  },
-  {
-    text: `I had my garden levelled off and porcelain slabs laid with sleeper steps made into a bank leading up to the top grass and sleeper beds. Great transformation, all work done to a very high standard. Russell kept me informed with what was going on daily.`,
-    by: "Google review",
-  },
-];
+const reviews = editLayerContent.collections["col_reviews_83a2699a"].items.map((item) => ({
+  id: item.id,
+  "text": item.fields["text"],
+  "by": item.fields["by"],
+}));
 
-const process = [
-  { n: "01", title: "A visit and a plan", body: "Russell comes out, looks at the garden and talks through what you are after, often suggesting ideas to get more out of the space, then gives you a price." },
-  { n: "02", title: "Levels and falls set out", body: "Before anything is laid, the levels and falls are set out so water runs off the patio and the finished surface sits true to the house and garden." },
-  { n: "03", title: "Built and laid", body: "Paving, walls, steps and turf go in to the plan, with the cuts around drains and edges kept precise and the budget held to the original quote." },
-  { n: "04", title: "Finished and left clean", body: "The garden is finished to a high standard and the site left clean and tidy, with you kept informed along the way." },
-];
+const process = editLayerContent.collections["col_process_159c3656"].items.map((item) => ({
+  id: item.id,
+  "n": item.fields["n"],
+  "title": item.fields["title"],
+  "body": item.fields["body"],
+}));
 
 export default function Page() {
   return (
@@ -129,17 +87,16 @@ export default function Page() {
         {/* HERO */}
         <section className="hero" data-section-id="hero">
           <div className="hero-media">
-            <img src="/assets/images/04-places.webp" alt="Finished porcelain patio, raised bed and steps by Price Landscaping, Swansea" loading="eager" />
+            <img src={editLayerContent.media["media_app-page-tsx-132-12_9fbc4150"].publishedSrc} alt={editLayerContent.media["media_app-page-tsx-132-12_9fbc4150"].alt} loading="eager" />
           </div>
           <div className="hero-scrim" />
           <div className="container hero-inner">
-            <p className="eyebrow">Landscaper, Loughor and Swansea SA4</p>
-            <h1>Garden landscaping, patios and driveways across Loughor and Swansea, with the levels run true.</h1>
+            <p className="eyebrow">{editLayerContent.scalars["162481bfc72cb454"]}</p>
+            <h1>{editLayerContent.scalars["4b12ac26eaff817a"]}</h1>
             <p className="hero-sub">
-              Price Landscaping transforms gardens across Swansea, laying patios, driveways, sleeper walls and turf with the levels and falls set out true and the original quote held.
-            </p>
+              {editLayerContent.scalars["45b7b94f8ff691f0"]}</p>
             <div className="hero-cta">
-              <a className="btn btn-primary" href="#quote">Get a quote</a>
+              <a className="btn btn-primary" href="#quote">{editLayerContent.scalars["c29db3487cf662eb"]}</a>
               <a className="btn btn-secondary" href={`tel:${PHONE_TEL}`} style={{ color: "#fff", borderColor: "#fff" }}>Call {PHONE}</a>
             </div>
             <p className="hero-proof"><span className="accent-text">4.9</span> on Google · 123 reviews</p>
@@ -160,22 +117,22 @@ export default function Page() {
         {/* THE DIFFERENCE (about) - content rows, stats inline */}
         <section className="section difference" data-section-id="the-difference">
           <div className="container">
-            <p className="eyebrow" data-reveal>What Price Landscaping is known for</p>
+            <p className="eyebrow" data-reveal>{editLayerContent.scalars["3d4bdf76ce0f7b3d"]}</p>
             <div className="difference-item" data-reveal>
               <h3>Levels, falls and drain cuts <span className="accent-text">run true</span>.</h3>
-              <p>The part that goes wrong elsewhere is the part the team gets right: surfaces set out so water runs off, slabs sitting flat, and the cuts around drains and edges kept precise across the whole garden.</p>
+              <p>{editLayerContent.scalars["b575e36bec82676b"]}</p>
             </div>
             <div className="difference-item" data-reveal>
-              <h3>Ideas that get more out of the space.</h3>
-              <p>You can come with a rough idea and leave with a better one. Plans are adapted as the work goes on, and the side returns and awkward corners are worked into usable garden rather than left over.</p>
+              <h3>{editLayerContent.scalars["361e650ff9072b71"]}</h3>
+              <p>{editLayerContent.scalars["f9512b0f5df6d0cd"]}</p>
             </div>
             <div className="difference-item" data-reveal>
-              <h3>The quote held, the site kept clean.</h3>
-              <p>The original price is stuck to, with extra charged only for work you add along the way, and the garden is left clean and tidy with you kept informed day to day.</p>
+              <h3>{editLayerContent.scalars["bf13155cb94a901b"]}</h3>
+              <p>{editLayerContent.scalars["876b342295ea8453"]}</p>
             </div>
             <div className="stats-band" data-reveal>
               {stats.map((s) => (
-                <div className="stat" key={s.label}>
+                <div className="stat" key={s.id}>
                   <div className="stat-num">{s.num}</div>
                   <div className="stat-label">{s.label}</div>
                 </div>
@@ -187,11 +144,11 @@ export default function Page() {
         {/* SERVICES */}
         <section className="section" data-section-id="services">
           <div className="container">
-            <h2 data-reveal>What we take on</h2>
-            <p className="section-intro" data-reveal>Hard and soft landscaping across Swansea, from a single patio to a full garden transformation.</p>
+            <h2 data-reveal>{editLayerContent.scalars["7f0b7125989a2d67"]}</h2>
+            <p className="section-intro" data-reveal>{editLayerContent.scalars["3206cf09177706a6"]}</p>
             <div style={{ marginTop: "1.5rem" }}>
               {services.map((s) => (
-                <div className="service-row" key={s.name} data-reveal>
+                <div className="service-row" key={s.id} data-reveal>
                   <span className="service-dot" aria-hidden="true" />
                   <div>
                     <div className="service-name">{s.name}</div>
@@ -206,11 +163,11 @@ export default function Page() {
         {/* GALLERY */}
         <section className="section" data-section-id="gallery" id="work">
           <div className="container">
-            <h2 data-reveal>Recent gardens around Swansea</h2>
-            <p className="section-intro" data-reveal>A selection of finished patios, paving, walls and turf from gardens across the SA4 area and wider Swansea.</p>
+            <h2 data-reveal>{editLayerContent.scalars["6cefddf4bebe81af"]}</h2>
+            <p className="section-intro" data-reveal>{editLayerContent.scalars["0f265dc319190299"]}</p>
             <div className="gallery-masonry" style={{ marginTop: "1.5rem" }}>
               {gallery.map((g) => (
-                <figure className="gallery-item" key={g.src}>
+                <figure className="gallery-item" key={g.id}>
                   <img src={g.src} alt={g.cap} loading="lazy" />
                   <figcaption className="gallery-cap">{g.cap}</figcaption>
                 </figure>
@@ -222,7 +179,7 @@ export default function Page() {
         {/* REVIEWS */}
         <section className="section reviews" data-section-id="reviews" id="reviews">
           <div className="container">
-            <h2 data-reveal>What Swansea homeowners say</h2>
+            <h2 data-reveal>{editLayerContent.scalars["a9ea79154bb13255"]}</h2>
             <p className="review-stat" data-reveal><span>4.9</span> Google rating, 123 reviews</p>
             <div className="review-grid">
               {reviews.map((r) => (
@@ -239,10 +196,10 @@ export default function Page() {
         {/* PROCESS */}
         <section className="section process" data-section-id="process">
           <div className="container">
-            <p className="eyebrow" data-reveal>How a job works</p>
+            <p className="eyebrow" data-reveal>{editLayerContent.scalars["f8aef8d65e7d1f9f"]}</p>
             <div className="process-grid">
               {process.map((p) => (
-                <div className="process-step" key={p.n} data-reveal>
+                <div className="process-step" key={p.id} data-reveal>
                   <div className="process-num">{p.n}</div>
                   <div>
                     <div className="process-title">{p.title}</div>
@@ -257,7 +214,7 @@ export default function Page() {
         {/* AREAS + HOURS */}
         <section className="section" data-section-id="areas" id="areas">
           <div className="container">
-            <h2 data-reveal>Where we work</h2>
+            <h2 data-reveal>{editLayerContent.scalars["df45c4a0722b4470"]}</h2>
             <div className="areas-grid" style={{ marginTop: "1.5rem" }}>
               <div className="map-embed" data-reveal>
                 <iframe
@@ -268,13 +225,13 @@ export default function Page() {
                 />
               </div>
               <div data-reveal>
-                <p>Based in Loughor in the SA4 area, Price Landscaping covers Swansea and the surrounding towns and villages, from Gorseinon and Gowerton across to Killay, Sketty and out towards Llanelli.</p>
+                <p>{editLayerContent.scalars["2f57a4341bd7ca5a"]}</p>
                 <ul className="areas-districts">
                   {districts.map((d) => (
                     <li key={d}>{d}</li>
                   ))}
                 </ul>
-                <p className="hours">Monday to Friday, 7am to 5pm, and Saturday mornings.</p>
+                <p className="hours">{editLayerContent.scalars["2e26644a085e5029"]}</p>
               </div>
             </div>
           </div>
@@ -285,15 +242,14 @@ export default function Page() {
           <div className="container">
             <div className="quote-grid">
               <div className="quote-aside" data-reveal>
-                <p className="eyebrow">Get in touch</p>
-                <h2>Get a quote for your garden</h2>
+                <p className="eyebrow">{editLayerContent.scalars["cd98a7fbb8e2dd07"]}</p>
+                <h2>{editLayerContent.scalars["887fdbb6759c036f"]}</h2>
                 <p className="quote-lead">
-                  Tell us about the garden - the patio, drive or transformation you have in mind and roughly when - and Russell will come back to you with a price. Photos of the space help if you have them.
-                </p>
+                  {editLayerContent.scalars["ce20eaf69ad79a9a"]}</p>
                 <dl className="quote-details">
                   <div><dt>Call</dt><dd><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></dd></div>
-                  <div><dt>Based</dt><dd>Loughor, Swansea SA4</dd></div>
-                  <div><dt>Hours</dt><dd>Mon to Fri 7am to 5pm, Sat mornings</dd></div>
+                  <div><dt>Based</dt><dd>{editLayerContent.scalars["2e8c6334c50cf85e"]}</dd></div>
+                  <div><dt>Hours</dt><dd>{editLayerContent.scalars["c0f638bcbe1d1dc6"]}</dd></div>
                 </dl>
               </div>
               <div className="quote-formwrap" data-reveal>
@@ -313,7 +269,7 @@ export default function Page() {
               <p style={{ marginTop: "0.5rem" }}><a href={`tel:${PHONE_TEL}`}>{PHONE}</a></p>
             </div>
             <div>
-              <h4>Areas</h4>
+              <h4>{editLayerContent.scalars["69389b96f39ea75f"]}</h4>
               <ul className="footer-links">
                 <li>Gorseinon</li>
                 <li>Gowerton</li>
@@ -322,11 +278,11 @@ export default function Page() {
                 <li>Sketty</li>
                 <li>Llanelli</li>
               </ul>
-              <h4 style={{ marginTop: "1.25rem" }}>Hours</h4>
+              <h4 style={{ marginTop: "1.25rem" }}>{editLayerContent.scalars["9447d592bf7a3774"]}</h4>
               <p style={{ margin: 0 }}>Mon to Fri 7am to 5pm, Sat mornings</p>
             </div>
             <div>
-              <h4>Site</h4>
+              <h4>{editLayerContent.scalars["c61dc877a86b879b"]}</h4>
               <ul className="footer-links">
                 <li><a href="#work">Work</a></li>
                 <li><a href="#reviews">Reviews</a></li>
