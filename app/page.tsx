@@ -299,7 +299,7 @@ export default function Page() {
       </footer>
 
       <div id="mobile-quote-bar" aria-hidden="true">
-        <a className="btn btn-primary" href="#quote">Get a quote</a>
+        <a className="btn btn-primary" href="#quote">{editLayerContent["a926f1c38eff605e"]}</a>
       </div>
 
       <SiteEnhancements />
